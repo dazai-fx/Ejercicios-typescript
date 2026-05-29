@@ -1,0 +1,6 @@
+Teniendo instalado node
+Iniciamos el proyecto para generar un package.json pnpm init
+instalamos typescript en esta carpeta con el node_modules pnpm add -D typescript
+ahora para poder compilar typescript ejecutamos pnpm tsc ./ejercicio-1/main.ts
+Para poder compilar el archivo continuamente a modo observador  pnpm tsc ./ejercicio-1/main.ts -w
+si queremos que detecte todos los archivos typescript  primero hacemos un pnpm tsc init y luego pnpm tsc -w
